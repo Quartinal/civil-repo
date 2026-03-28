@@ -1,0 +1,10 @@
+{
+  "name": "Civil Proxy",
+  "icon": "icon.ico",
+  "summary": "Civil Proxy but AnuraOS-based",
+  "desc": "Civil Proxy as an Anura AboutBrowser (drop-in) replacement",
+  "package": "app.anura.civil",
+  "data": "app.zip",
+  "version": "0.1.0",
+  "category": "Apps"
+}
