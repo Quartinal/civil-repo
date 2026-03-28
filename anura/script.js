@@ -4,7 +4,7 @@
     code.textContent = `
         ${
             window.location.protocol !== "file:"
-                ? window.location.origin
+                ? window.location.origin + "/anura/"
                 : "https://civil-repo.quartinal.me/anura/"
         }
     `;
